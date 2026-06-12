@@ -1,0 +1,28 @@
+# Generated extension packages
+*.vsix
+
+# Node dependencies
+node_modules/
+
+# Secrets & credentials
+.env
+.env.*
+*.pat
+*.token
+*.secret
+secrets/
+credentials/
+.vscode-publisher-token
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor state
+.vscode/settings.json
+.vscode/launch.json
+
+# Explicitly keep the license
+!LICENSE
+!LICENSE.md
+!LICENSE.txt

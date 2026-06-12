@@ -1,0 +1,38 @@
+{
+  "name": "helsing-theme",
+  "displayName": "Helsing",
+  "description": "A high-contrast dark theme optimized for bright environments. VS Code port of the IntelliJ Helsing theme by igrmk.",
+  "version": "1.0.0",
+  "publisher": "YOUR_PUBLISHER_ID",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#3b3c3e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "high contrast",
+    "helsing"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Helsing",
+        "uiTheme": "vs-dark",
+        "path": "./themes/helsing-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/igrmk/helsing"
+  }
+}
